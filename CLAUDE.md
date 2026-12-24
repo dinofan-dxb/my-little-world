@@ -10,7 +10,7 @@ It started as one of the games in Frank's Mini Games (`D:\Claude Code Projects\f
 
 ## Multiplayer
 Servers are stored in the same Supabase project as Frank's Mini Games, so a server code works on both websites.
-On claude.ai, multiplayer is blocked, so the game tells players to go to `FMG_SITE` (https://my-little-world.vercel.app). If the Vercel address changes, update `FMG_SITE` in `public/index.html`.
+On claude.ai, multiplayer is blocked, so the game tells players to go to `FMG_SITE` (https://my-little-world-chi.vercel.app). If the Vercel address changes, update `FMG_SITE` in `public/index.html`.
 
 ## Saves
 Solo worlds are saved in the browser's localStorage (`mlw1`). Saves do not move between websites by themselves; players can move a world with the in-game save code ("Save code" button, then paste it on the new site).

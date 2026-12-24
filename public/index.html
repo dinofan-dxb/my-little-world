@@ -1443,7 +1443,7 @@ addEventListener('keydown',e=>{const sl=hbSlots(),i=+e.key-1;if(started&&i>=0&&i
 // ---------- menu ----------
 const panel=document.getElementById('panel'),card=document.getElementById('card');
 // ---------- Supabase servers (shared worlds live in Frank's Mini Games' own Supabase, not in a Claude account) ----------
-const SUPA_URL='https://faitatmhufhevgisxsys.supabase.co',SUPA_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZhaXRhdG1odWZoZXZnaXN4c3lzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE3MDE5MzYsImV4cCI6MjEwNzI3NzkzNn0.p6PacQjoX_9lEzM7gEEuvGRar_0iirytP0aVmMgHEVI',FMG_SITE='https://my-little-world.vercel.app';
+const SUPA_URL='https://faitatmhufhevgisxsys.supabase.co',SUPA_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZhaXRhdG1odWZoZXZnaXN4c3lzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE3MDE5MzYsImV4cCI6MjEwNzI3NzkzNn0.p6PacQjoX_9lEzM7gEEuvGRar_0iirytP0aVmMgHEVI',FMG_SITE='https://my-little-world-chi.vercel.app';
 const onClaudeAi=()=>{try{return !!(window.claude&&window.claude.use)||/(^|\.)claude\.ai$|claudeusercontent/.test(location.hostname)}catch(e){return false}};
 setTimeout(()=>{try{if(!onClaudeAi()&&SUPA_URL)loadSupa().catch(()=>{})}catch(e){}},300);
 function loadSupa(){if(window.supabase)return Promise.resolve(window.supabase);if(loadSupa.p)return loadSupa.p;loadSupa.p=new Promise((ok,bad)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js';sc.onload=()=>window.supabase?ok(window.supabase):bad(new Error('load'));sc.onerror=()=>bad(new Error('load'));document.head.appendChild(sc)});loadSupa.p.catch(()=>{loadSupa.p=null});return loadSupa.p}
